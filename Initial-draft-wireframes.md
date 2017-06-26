@@ -1,1 +1,1 @@
-![](https://github.com/squad-three/squad-three-front-end/commit/15be26f4f18c6cdc6316bcd5b048b61d2bf52143#diff-0b9b03d0373f803dea4604d7ef538313)
+![Initial project wireframe](https://raw.githubusercontent.com/squad-three/squad-three-front-end/planning/bucket-list-project-wireframe.jpg)
